@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**CUSCUSLLUELA/CUSCUSLLUELA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Fernando López de los Mozos Donate
 
-Here are some ideas to get you started:
+Computer Engineering student focused on backend development, web applications and digital products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building AtriumPass, a QR-based ticketing and access control system for events.
+
+## Tech Stack
+
+Java · Spring Boot · PostgreSQL · SQL Server · Spring Security · Docker · Angular · HTML · CSS · JavaScript
+
+## Interests
+
+Backend Development · APIs · Cybersecurity · Software Architecture · Entrepreneurship · Sports Performance · Investing
+
+## Featured Project
+
+### AtriumPass
+
+QR-based ticketing and access control system for events.
+
+Currently working on:
+- QR generation and validation
+- Event access control
+- Ticket management
+- Secure backend architecture
